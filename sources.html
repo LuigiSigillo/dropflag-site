@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Data Sources &amp; Attributions — Dropflag</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #0f172a; --card: #1e293b; --text: #f1f5f9; --muted: #94a3b8; --accent: #38bdf8; --border: #334155; }
+    @media (prefers-color-scheme: light) { :root { --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #475569; --accent: #0284c7; --border: #e2e8f0; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    main { max-width: 780px; margin: 0 auto; padding: 36px 20px 64px; }
+    article { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 28px; }
+    h1 { margin: 0 0 8px; font-size: 1.75rem; }
+    h2 { margin: 28px 0 8px; font-size: 1.15rem; }
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    a { color: var(--accent); }
+    .top-link { display: inline-block; margin-bottom: 16px; text-decoration: none; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="top-link" href="index.html">&larr; Dropflag</a>
+    <article>
+      <h1>Data Sources &amp; Attributions — Dropflag</h1>
+      <p>Dropflag bundles offline travel catalogs so search, country tracking, and overview maps work without calling live geocoding APIs.</p>
+
+      <h2>Bundled Offline Catalogs</h2>
+      <ul>
+        <li><strong>Countries &amp; Territories (250 ISO2 entries):</strong> curated ISO country and territory list, including Kosovo (<code>XK</code>). Territories are counted separately in personal country totals.</li>
+        <li><strong>World Overview Geometry:</strong> <a href="https://github.com/topojson/world-atlas">world-atlas 2</a> (ISC license) derived from <a href="https://www.naturalearthdata.com/">Natural Earth</a> 1:50m boundaries (public domain). Microstates and tiny atolls below 1:50m may not appear as polygons.</li>
+        <li><strong>World Cities &amp; Neighborhood Filtering:</strong> GeoNames <code>cities500</code> snapshot paired with neighborhood classification data derived from <a href="https://www.openstreetmap.org/copyright">&copy; OpenStreetMap contributors</a> (ODbL 1.0) via QLever.</li>
+        <li><strong>UNESCO World Heritage Sites:</strong> offline snapshot based on the public UNESCO World Heritage List dataset.</li>
+        <li><strong>Airports, Ports, Seas &amp; Top 250 Attractions:</strong> curated offline travel reference catalogs for personal logging.</li>
+      </ul>
+
+      <h2>Optional Online Content</h2>
+      <p>When you are online, Dropflag loads optional read-only map tiles and visuals over HTTPS:</p>
+      <ul>
+        <li><strong>Map Tiles:</strong> <a href="https://openfreemap.org/">OpenFreeMap</a> &amp; <a href="https://www.openstreetmap.org/copyright">&copy; OpenStreetMap contributors</a>.</li>
+        <li><strong>Country Flags:</strong> <a href="https://flagcdn.com/">FlagCDN</a>.</li>
+        <li><strong>Place Thumbnails &amp; Summaries:</strong> <a href="https://en.wikipedia.org/">Wikipedia / Wikimedia</a>.</li>
+      </ul>
+
+      <h2>Counting &amp; Estimates</h2>
+      <p>Travel counts, inferred countries from visited places/airports, and straight-line distance / CO<sub>2</sub> estimates are designed for personal travel logging rather than official border or aviation records.</p>
+    </article>
+  </main>
+</body>
+</html>

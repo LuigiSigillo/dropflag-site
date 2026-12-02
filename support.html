@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Support &amp; FAQ — Dropflag</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #0f172a; --card: #1e293b; --text: #f1f5f9; --muted: #94a3b8; --accent: #38bdf8; --border: #334155; }
+    @media (prefers-color-scheme: light) { :root { --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #475569; --accent: #0284c7; --border: #e2e8f0; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    main { max-width: 780px; margin: 0 auto; padding: 36px 20px 64px; }
+    article { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 28px; }
+    h1 { margin: 0 0 8px; font-size: 1.75rem; }
+    h2 { margin: 28px 0 8px; font-size: 1.15rem; }
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    a { color: var(--accent); }
+    .top-link { display: inline-block; margin-bottom: 16px; text-decoration: none; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="top-link" href="index.html">&larr; Dropflag</a>
+    <article>
+      <h1>Support &amp; FAQ — Dropflag</h1>
+      <p>Dropflag is a local-only travel tracker for Android, iOS, and Web. No account or login is required.</p>
+
+      <h2>How do I back up or move my data to a new device?</h2>
+      <p>Open the app menu &rarr; <strong>Import / Export</strong> &rarr; <strong>Export CSV</strong>, and save the file outside the app. On your new device, open <strong>Import / Export</strong> &rarr; <strong>Import CSV / JSON</strong>, check the preview counts, and confirm.</p>
+
+      <h2>Can I import from Polarsteps, Pin Traveler, Flighty, or byAir?</h2>
+      <p>Yes. Select your exported file directly inside <strong>Import / Export</strong>. All conversion runs locally on your device. App names refer only to their export formats; Dropflag is not affiliated with or endorsed by those services.</p>
+
+      <h2>Why are detailed map tiles or photos unavailable offline?</h2>
+      <p>All place catalogs and the overview vector map are bundled inside the app and work offline. Detailed map tiles, flags, and Wikipedia photos load on demand when online and gracefully fall back when offline.</p>
+
+      <h2>How do I delete my travel history?</h2>
+      <p>Remove individual entries inside the app, or clear app storage / uninstall the app to wipe all local data immediately.</p>
+
+      <h2>Report a Bug or Request Help</h2>
+      <p>Please include what you were trying to do, what happened, your platform (Android, iOS, or Web), and app version. Do <strong>not</strong> attach your personal CSV backup or private travel notes to public reports.</p>
+      <ul>
+        <li>Bug tracker &amp; feedback: <a href="https://github.com/LuigiSigillo/dropflag-site/issues">GitHub Issues</a></li>
+        <li>Privacy Policy: <a href="privacy.html">Read Privacy Policy</a></li>
+        <li>Data Sources: <a href="sources.html">Catalog Coverage &amp; Attributions</a></li>
+      </ul>
+
+      <h2>Supporto rapido (Italiano)</h2>
+      <p>Dropflag salva i tuoi viaggi solo sul dispositivo (nessun account, nessun cloud). Per backup o trasferimenti usa <strong>Importa ed esporta &rarr; Esporta CSV</strong>. Per segnalazioni apri una issue su <a href="https://github.com/LuigiSigillo/dropflag-site/issues">GitHub Issues</a> senza allegare note private o file CSV personali.</p>
+    </article>
+  </main>
+</body>
+</html>

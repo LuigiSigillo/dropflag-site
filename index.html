@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dropflag — Privacy &amp; Support</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #0f172a; --card: #1e293b; --text: #f1f5f9; --muted: #94a3b8; --accent: #38bdf8; --border: #334155; }
+    @media (prefers-color-scheme: light) { :root { --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #475569; --accent: #0284c7; --border: #e2e8f0; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    main { max-width: 720px; margin: 0 auto; padding: 48px 20px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 28px; }
+    h1 { margin: 0 0 8px; font-size: 1.75rem; }
+    p { color: var(--muted); margin: 0 0 20px; }
+    nav { display: grid; gap: 12px; }
+    a { display: block; padding: 14px 16px; border: 1px solid var(--border); border-radius: 12px; color: var(--text); text-decoration: none; font-weight: 600; }
+    a:hover { border-color: var(--accent); color: var(--accent); }
+    small { display: block; font-weight: 400; color: var(--muted); margin-top: 2px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="card">
+      <h1>Dropflag</h1>
+      <p>A local-only, privacy-first personal travel map for countries, cities, UNESCO sites, airports, ports, seas, and top attractions.</p>
+      <nav>
+        <a href="privacy.html">Privacy Policy<small>How Dropflag keeps your travel history strictly on your device</small></a>
+        <a href="support.html">Support &amp; FAQ<small>Backup, CSV/JSON imports, offline behavior, and troubleshooting</small></a>
+        <a href="sources.html">Data Sources &amp; Attributions<small>Bundled catalogs, map data licenses, and optional online lookups</small></a>
+        <a href="https://github.com/LuigiSigillo/dropflag-site/issues">Feedback &amp; Bug Reports<small>Report an issue or suggest an improvement on GitHub Issues</small></a>
+      </nav>
+    </div>
+  </main>
+</body>
+</html>
